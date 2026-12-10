@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Carte Artisanale — Kavos Monastir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@300;400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="carte">
+
+  <aside class="sidecar" aria-label="Informations et outils rapides">
+    <div class="sidecar-top">
+      <button type="button" class="sidecar-icon" data-open="order-modal" title="Panier / Click & Collect">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <span class="sidecar-count" id="cart-badge">1</span>
+      </button>
+    </div>
+    <div class="sidecar-track">
+      <span class="garaje sidecar-notice" id="sidecar-status">TORRÉFACTION ARTISANALE • MONASTIR 5000</span>
+    </div>
+    <div class="sidecar-bottom">
+      <button type="button" id="sound-btn" class="sidecar-icon" title="Ambiance sonore">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+      </button>
+      <a href="adresse.html" class="sidecar-icon" title="Adresse Monastir 5000">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2"/>
+        </svg>
+      </a>
+    </div>
+  </aside>
+
+  <div class="page-shell">
+    <header class="navbar">
+      <div class="wrap nav-row">
+        <a href="index.html" class="logo">Kavos</a>
+        <nav aria-label="Navigation principale">
+          <a href="barista.html" class="garaje">BARISTA</a>
+          <a href="carte.html" class="garaje active-nav">LA CARTE</a>
+          <a href="espace.html" class="garaje">ESPACE</a>
+          <a href="grains.html" class="garaje">GRAINS</a>
+          <a href="adresse.html" class="garaje">ADRESSE</a>
+        </nav>
+        <div class="nav-actions">
+          <span class="garaje status-text" id="open-status">OUVERT • MONASTIR 5000</span>
+          <button type="button" class="btn-filled" data-open="order-modal">COMMANDER</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap main-content">
+      <section class="section-block page-top">
+        <div class="breadcrumb">
+          <a href="index.html" class="link-underline">Accueil</a>
+          <span class="garaje">/ 02. LA CARTE ARTISANALE</span>
+        </div>
+        <div class="section-head">
+          <span class="garaje">LA CARTE ARTISANALE • MONASTIR</span>
+          <h1 class="display-lg">Boissons &<br>Atelier.</h1>
+          <p class="section-desc">Préparées chaudes ou glacées avec le lait végétal de votre choix. Vous hésitez ? <a href="barista.html" class="link-underline">Consultez le Barista Virtuel</a>.</p>
+        </div>
+
+        <div class="filter-bar" id="menu-tabs">
+          <button type="button" class="tab-link active" data-cat="all">TOUT (12)</button>
+          <button type="button" class="tab-link" data-cat="hot">CAFÉS SIGNATURES (03)</button>
+          <button type="button" class="tab-link" data-cat="cold">BOISSONS FROIDES (03)</button>
+          <button type="button" class="tab-link" data-cat="tea">MATCHA & THÉS (02)</button>
+          <button type="button" class="tab-link" data-cat="sweet">PÂTISSERIES (04)</button>
+        </div>
+
+        <div class="grid-4" id="menu-grid"></div>
+
+        <details class="editorial-details">
+          <summary class="garaje">ALLERGÈNES, LAITS VÉGÉTAUX & ALTERNATIVES</summary>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th class="garaje">CRÉATION</th>
+                <th class="garaje">ALLERGÈNES</th>
+                <th class="garaje">ALTERNATIVE</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Latte Miel & Cardamome</td>
+                <td>Lait (si entier)</td>
+                <td>100 % Végan (avoine + agave)</td>
+              </tr>
+              <tr>
+                <td>Cortado Noisette Torréfiée</td>
+                <td>Fruits à coque (praliné)</td>
+                <td>Option sans noisette disponible</td>
+              </tr>
+              <tr>
+                <td>Matcha Cérémonial Uji</td>
+                <td>Aucun</td>
+                <td>Lait d’amande, avoine ou vache</td>
+              </tr>
+              <tr>
+                <td>Cinnamon Roll & Cardamom Bun</td>
+                <td>Gluten, Lait, Œufs</td>
+                <td>Option sans lactose le week-end</td>
+              </tr>
+              <tr>
+                <td>Banana Bread & Cookie Sarrasin</td>
+                <td>Gluten (sauf sarrasin), Fruits à coque</td>
+                <td>100 % Végan</td>
+              </tr>
+            </tbody>
+          </table>
+        </details>
+
+        <div class="cross-nav">
+          <a href="grains.html" class="link-underline">Acheter nos grains torréfiés en sachet 250g →</a>
+          <a href="espace.html" class="link-underline">Déguster sur place : découvrir La Salle →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <span class="garaje">KAVOS MONASTIR</span>
+          <p class="footer-copy">Unnamed Road Monastir, 5000 • Lun–Sam 10h00–22h00.</p>
+        </div>
+        <div>
+          <span class="garaje">NAVIGATION</span>
+          <p class="footer-copy"><a href="barista.html" class="link-underline">Barista</a> • <a href="espace.html" class="link-underline">Espace</a> • <a href="grains.html" class="link-underline">Grains</a> • <a href="adresse.html" class="link-underline">Adresse</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="order-modal"></dialog>
+  <dialog id="confirm-modal"></dialog>
+</body>
+</html>

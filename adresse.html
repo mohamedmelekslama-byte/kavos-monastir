@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adresse & Horaires — Kavos Monastir 5000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@300;400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="adresse">
+
+  <aside class="sidecar" aria-label="Informations et outils rapides">
+    <div class="sidecar-top">
+      <button type="button" class="sidecar-icon" data-open="order-modal" title="Panier / Click & Collect">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <span class="sidecar-count" id="cart-badge">1</span>
+      </button>
+    </div>
+    <div class="sidecar-track">
+      <span class="garaje sidecar-notice" id="sidecar-status">TORRÉFACTION ARTISANALE • MONASTIR 5000</span>
+    </div>
+    <div class="sidecar-bottom">
+      <button type="button" id="sound-btn" class="sidecar-icon" title="Ambiance sonore">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+      </button>
+      <a href="adresse.html" class="sidecar-icon" title="Adresse Monastir 5000">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2"/>
+        </svg>
+      </a>
+    </div>
+  </aside>
+
+  <div class="page-shell">
+    <header class="navbar">
+      <div class="wrap nav-row">
+        <a href="index.html" class="logo">Kavos</a>
+        <nav aria-label="Navigation principale">
+          <a href="barista.html" class="garaje">BARISTA</a>
+          <a href="carte.html" class="garaje">LA CARTE</a>
+          <a href="espace.html" class="garaje">ESPACE</a>
+          <a href="grains.html" class="garaje">GRAINS</a>
+          <a href="adresse.html" class="garaje active-nav">ADRESSE</a>
+        </nav>
+        <div class="nav-actions">
+          <span class="garaje status-text" id="open-status">OUVERT • MONASTIR 5000</span>
+          <button type="button" class="btn-filled" data-open="order-modal">COMMANDER</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap main-content">
+      <section class="section-block page-top">
+        <div class="breadcrumb">
+          <a href="index.html" class="link-underline">Accueil</a>
+          <span class="garaje">/ 05. ADRESSE & HORAIRES</span>
+        </div>
+        <div class="section-head">
+          <span class="garaje">MONASTIR • CODE POSTAL 5000</span>
+          <h1 class="display-lg">Nous<br>Rejoindre.</h1>
+          <p class="section-desc">Comptoir d’extraction, espace de travail calme et retrait Click & Collect en 10 minutes.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="product-card">
+            <div>
+              <span class="garaje" style="color:var(--smoke)">LOCALISATION</span>
+              <h2 style="font-size: 28px; font-weight: 400; margin: 12px 0;">Unnamed Road Monastir, 5000</h2>
+              <p class="product-desc">Monastir, Gouvernorat de Monastir, Tunisie.</p>
+              <table class="data-table" style="margin-top: 24px;">
+                <tbody>
+                  <tr>
+                    <td class="garaje" style="font-size:12px;color:var(--smoke)">TÉLÉPHONE</td>
+                    <td>22 399 000</td>
+                  </tr>
+                  <tr>
+                    <td class="garaje" style="font-size:12px;color:var(--smoke)">E-MAIL</td>
+                    <td><a href="mailto:bonjour@kavos-monastir.tn" class="link-underline">bonjour@kavos-monastir.tn</a></td>
+                  </tr>
+                  <tr>
+                    <td class="garaje" style="font-size:12px;color:var(--smoke)">INSTAGRAM</td>
+                    <td>@kavos_coffeehouse</td>
+                  </tr>
+                  <tr>
+                    <td class="garaje" style="font-size:12px;color:var(--smoke)">FIDÉLITÉ</td>
+                    <td>6<sup>e</sup> boisson offerte sur présentation de votre nom</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="product-foot" style="margin-top: 24px;">
+              <a href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ_wujY3QTAhMR6ADwwdGVhEs" target="_blank" rel="noopener" class="btn-filled">OUVRIR DANS GOOGLE MAPS</a>
+              <button type="button" class="link-underline" data-open="order-modal">Commander en retrait</button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div>
+              <span class="garaje" style="color:var(--smoke)">HORAIRES DU COMPTOIR</span>
+              <h2 style="font-size: 28px; font-weight: 400; margin: 12px 0;">Ouverture Hebdomadaire</h2>
+              <table class="data-table" style="margin-top: 24px;">
+                <tbody>
+                  <tr><td class="garaje" style="font-size:12px">LUNDI</td><td>10h00 – 22h00</td></tr>
+                  <tr><td class="garaje" style="font-size:12px">MARDI</td><td>10h00 – 22h00</td></tr>
+                  <tr><td class="garaje" style="font-size:12px">MERCREDI</td><td>10h00 – 22h00</td></tr>
+                  <tr><td class="garaje" style="font-size:12px">JEUDI</td><td>10h00 – 22h00</td></tr>
+                  <tr><td class="garaje" style="font-size:12px">VENDREDI</td><td>10h00 – 22h00</td></tr>
+                  <tr><td class="garaje" style="font-size:12px">SAMEDI</td><td>10h00 – 22h00</td></tr>
+                  <tr><td class="garaje" style="font-size:12px;color:var(--smoke)">DIMANCHE</td><td style="color:var(--smoke)">Fermé</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="product-foot" style="margin-top: 24px;">
+              <a href="carte.html" class="link-underline">Consulter la carte</a>
+              <a href="espace.html" class="link-underline">Découvrir la salle</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <span class="garaje">KAVOS MONASTIR</span>
+          <p class="footer-copy">Unnamed Road Monastir, 5000 • Lun–Sam 10h00–22h00.</p>
+        </div>
+        <div>
+          <span class="garaje">NAVIGATION</span>
+          <p class="footer-copy"><a href="barista.html" class="link-underline">Barista</a> • <a href="carte.html" class="link-underline">La Carte</a> • <a href="espace.html" class="link-underline">Espace</a> • <a href="grains.html" class="link-underline">Grains</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="order-modal"></dialog>
+  <dialog id="confirm-modal"></dialog>
+</body>
+</html>

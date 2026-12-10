@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavos — Micro-Torréfaction & Café | Monastir 5000</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@300;400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+
+  <aside class="sidecar" aria-label="Informations et outils rapides">
+    <div class="sidecar-top">
+      <button type="button" class="sidecar-icon" data-open="order-modal" title="Panier / Click & Collect" aria-label="Ouvrir la commande">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <span class="sidecar-count" id="cart-badge">1</span>
+      </button>
+    </div>
+    <div class="sidecar-track">
+      <span class="garaje sidecar-notice" id="sidecar-status">TORRÉFACTION ARTISANALE • MONASTIR 5000</span>
+    </div>
+    <div class="sidecar-bottom">
+      <button type="button" id="sound-btn" class="sidecar-icon" title="Ambiance sonore" aria-label="Activer l'ambiance sonore">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+      </button>
+      <a href="adresse.html" class="sidecar-icon" title="Adresse Monastir 5000" aria-label="Aller à l'adresse">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2"/>
+        </svg>
+      </a>
+    </div>
+  </aside>
+
+  <div class="page-shell">
+    <header class="navbar">
+      <div class="wrap nav-row">
+        <a href="index.html" class="logo">Kavos</a>
+        <nav aria-label="Navigation principale">
+          <a href="barista.html" class="garaje">BARISTA</a>
+          <a href="carte.html" class="garaje">LA CARTE</a>
+          <a href="espace.html" class="garaje">ESPACE</a>
+          <a href="grains.html" class="garaje">GRAINS</a>
+          <a href="adresse.html" class="garaje">ADRESSE</a>
+        </nav>
+        <div class="nav-actions">
+          <span class="garaje status-text" id="open-status">OUVERT • MONASTIR 5000</span>
+          <button type="button" class="btn-filled" data-open="order-modal">COMMANDER</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Full-Bleed Atmospheric Hero -->
+    <section class="hero-bleed">
+      <img
+        class="hero-bg"
+        src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1800&q=85"
+        alt="Grains de café torréfiés sur surface brute"
+      >
+      <div class="hero-scrim"></div>
+      <div class="wrap hero-inner">
+        <p class="garaje hero-kicker">MICRO-TORRÉFACTION • MONASTIR 5000</p>
+        <h1 class="display-xl">L’art du<br>café lent.</h1>
+        <div class="hero-bottom">
+          <p class="hero-lead">Chaque tasse est extraite à la minute à partir de grains de spécialité sourcés en direct. Installez-vous sur place à Monastir ou commandez en retrait rapide.</p>
+          <div class="hero-cta-group">
+            <button type="button" class="btn-pill-photo" data-open="order-modal">CLICK & COLLECT</button>
+            <a href="carte.html" class="link-underline light">Explorer la carte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="wrap main-content">
+      <!-- Sommaire des pages liées -->
+      <section class="section-block">
+        <div class="section-head">
+          <span class="garaje">INDEX ÉDITORIAL • 05 CHAPITRES</span>
+          <h2 class="display-lg">Maison<br>Kavos.</h2>
+          <p class="section-desc">Naviguez entre notre guide d’extraction, la carte du comptoir, la salle de travail, nos lots torréfiés et notre adresse à Monastir.</p>
+        </div>
+
+        <div class="series-frame" style="aspect-ratio: 21 / 9; margin-bottom: 40px;">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1600&q=85" alt="Mouture et grains de spécialité Kavos" loading="lazy">
+          <div class="series-overlay">Matière &<br>Origine.</div>
+        </div>
+
+        <div class="grid-2 collection-grid">
+          <a href="barista.html" class="series-card chapter-link">
+            <div class="series-frame">
+              <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=1000&q=80" alt="Barista Virtuel">
+              <div class="series-overlay">Barista<br>Virtuel.</div>
+            </div>
+            <div class="series-meta-row">
+              <span class="garaje">01 / GUIDE PERSONNALISÉ</span>
+              <span class="link-underline">Trouver votre tasse</span>
+            </div>
+            <p class="series-desc">Isolez votre extraction idéale selon votre humeur aromatique, puis basculez vers la carte ou le Click & Collect.</p>
+          </a>
+
+          <a href="carte.html" class="series-card chapter-link">
+            <div class="series-frame">
+              <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=1000&q=80" alt="La Carte Artisanale">
+              <div class="series-overlay">La Carte<br>Artisanale.</div>
+            </div>
+            <div class="series-meta-row">
+              <span class="garaje">02 / BOISSONS & ATELIER (12)</span>
+              <span class="link-underline">Consulter les prix</span>
+            </div>
+            <p class="series-desc">Cafés signatures, infusions lentes à froid, matcha cérémonial d’Uji et pâtisseries maison de 5,500 DT à 8,500 DT.</p>
+          </a>
+
+          <a href="espace.html" class="series-card chapter-link">
+            <div class="series-frame">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80" alt="La Salle et Espace">
+              <div class="series-overlay">La Salle<br>& Calme.</div>
+            </div>
+            <div class="series-meta-row">
+              <span class="garaje">03 / TRAVAIL & CONCENTRATION</span>
+              <span class="link-underline">Voir les équipements</span>
+            </div>
+            <p class="series-desc">Wi-Fi haut débit, prises à chaque table, lumière naturelle et politique écrans pour travailler sereinement.</p>
+          </a>
+
+          <a href="grains.html" class="series-card chapter-link">
+            <div class="series-frame">
+              <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1000&q=80" alt="Nos Grains Torréfiés">
+              <div class="series-overlay">Nos<br>Grains.</div>
+            </div>
+            <div class="series-meta-row">
+              <span class="garaje">04 / MICRO-TORRÉFACTION 250G</span>
+              <span class="link-underline">Réserver un lot</span>
+            </div>
+            <p class="series-desc">Éthiopie Guji, Colombie Pink Bourbon, Kenya Nyeri AA et Guatemala : les origines utilisées au bar disponibles pour la maison.</p>
+          </a>
+        </div>
+
+        <!-- Bandeau passerelle vers Adresse -->
+        <div class="recessed-panel" style="margin-top: 40px;">
+          <div class="reco-bar" style="margin-top: 0;">
+            <div>
+              <span class="garaje">05 / NOUS REJOINDRE • MONASTIR 5000</span>
+              <h3>Unnamed Road Monastir, 5000 — Lun–Sam 10h00 à 22h00</h3>
+              <p>Retrait comptoir en 10 minutes ou dégustation sur place. Tél. : 22 399 000.</p>
+            </div>
+            <a href="adresse.html" class="btn-filled">ACCÈS & HORAIRES</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <span class="garaje">KAVOS MONASTIR</span>
+          <p class="footer-copy">Micro-torréfaction et espace café à Monastir. 6<sup>e</sup> boisson offerte sur simple présentation de votre nom.</p>
+        </div>
+        <div>
+          <span class="garaje">CHAPITRES</span>
+          <p class="footer-copy">
+            <a href="barista.html" class="link-underline">Barista Virtuel</a><br>
+            <a href="carte.html" class="link-underline">La Carte</a><br>
+            <a href="espace.html" class="link-underline">Espace & Wi-Fi</a>
+          </p>
+        </div>
+        <div>
+          <span class="garaje">TORRÉFACTION & LIEU</span>
+          <p class="footer-copy">
+            <a href="grains.html" class="link-underline">Nos Grains (250g)</a><br>
+            <a href="adresse.html" class="link-underline">Unnamed Road Monastir, 5000</a>
+          </p>
+        </div>
+        <div>
+          <span class="garaje">CONTACT</span>
+          <p class="footer-copy">Tél. : 22 399 000<br><a href="mailto:bonjour@kavos-monastir.tn" class="link-underline">bonjour@kavos-monastir.tn</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modales partagées -->
+  <dialog id="order-modal"></dialog>
+  <dialog id="confirm-modal"></dialog>
+</body>
+</html>
